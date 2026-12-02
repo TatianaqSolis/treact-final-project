@@ -1530,6 +1530,10 @@ MOBILE RESPONSIVENESS ↓
     padding-left: 32px;
     line-height: 1.5;
   }
+  .header__email {
+    flex-direction: column;
+    height: auto;
+  }
   .header__email--btn {
     width: 100%;
     padding: 16px 0;
